@@ -1,3 +1,3 @@
 # Other pages
-[Second](2nd-page)  
-[Third](3rd-page)
+[First Analysis](analysis-one)  
+[Second Analysis](analysis-two)
