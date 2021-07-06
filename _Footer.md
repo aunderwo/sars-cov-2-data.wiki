@@ -1,3 +1,3 @@
 **A nice footer**
 
-[Back home]()
+[Back home](wiki)
