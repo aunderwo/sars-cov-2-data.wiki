@@ -1,2 +1,2 @@
 # Other pages
-[one](first_page)
+[one](Second-page)
