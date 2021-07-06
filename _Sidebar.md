@@ -1,2 +1,3 @@
 # Other pages
-[one](Second-page)
+[Second](2nd-page)
+[Third](3rd-page)
